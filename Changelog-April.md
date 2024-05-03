@@ -3,7 +3,9 @@ KGNummer.txt als Eingabe für Jahresendlauf überall durch KGTemp (Dataflex Tabe
 April 2024
 Quellcode bereinigt und lesbarer gemacht.
 Neueste Version ist jetzt immer auch auf GitHub.
-1. Filter ergänzt
+
+### # ** 1. Filter ergänzt**
+
 Constraints in Datenbanken: Sicherheit und Integrität
 
 In der Welt der Datenbanken spielen Constraints eine entscheidende Rolle, um die Integrität und die Qualität der gespeicherten Daten zu gewährleisten. Constraints, oder Beschränkungen, sind Regeln, die auf Datenbanken angewendet werden, um sicherzustellen, dass die Eingabe, Aktualisierung und Löschung von Daten konsistent und gemäß den definierten Anforderungen erfolgt.
