@@ -1,0 +1,1 @@
+Wie erfasse ich ???
