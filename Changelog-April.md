@@ -21,3 +21,5 @@ Zusammenfassend bieten Constraints in Datenbanken eine robuste Methode, um die K
 
 
 In Datenbanken gibt es verschiedene Arten von Constraints, die jeweils unterschiedliche Regeln durchsetzen. Zu den gängigsten gehören Primärschlüssel-Constraints, die jeden Datensatz eindeutig identifizieren, Fremdschlüssel-Constraints, die die referenzielle Integrität zwischen Tabellen sicherstellen, sowie Unique-Constraints, die Duplikate in bestimmten Spalten verhindern. Des Weiteren gibt es Check-Constraints, die eine Bedingung definieren, die alle Daten erfüllen müssen, und Not-Null-Constraints, die das Einfügen von Nullwerten in eine Spalte verhindern. Diese Constraints sind essenziell, um die Konsistenz und Zuverlässigkeit der Daten in einer Datenbank zu gewährleisten.
+![image](https://github.com/edgarwas/EKHN/assets/167617138/7d98fc81-5e79-4507-897a-7af0ee5be80b)
+
