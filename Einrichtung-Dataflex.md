@@ -9,3 +9,6 @@ Die Lizenz ist bei Euch auch im Programm zu sehen:
 
 
 ![grafik](https://github.com/edgarwas/EKHN/assets/167617138/cd50a686-3718-4bfd-a76f-e439055bf4a5)
+
+Die Speicherung der Daten erfolgt bei der EKHN z. Zt. auf einem NAS-Filer.
+Wie die Daten angelegt werden können (siehe Betriebshandbuch)
