@@ -19,6 +19,10 @@ Description This class is obsolete. It has been replaced with the cDbCJGrid clas
 As of revision 16.0, DataFlex includes full support for Codejock Software's COM Report Control package for creating grids. See Using Grids for more information.
 dbGrid is used to enable users to view and edit a scrolling, multi-column list of column values from a database table. The dbGrid class supports combo forms, checkboxes, spin forms and prompt buttons in individual columns or cells.
 
+Beschreibung Diese Klasse ist obsolet. Sie wurde durch die Klasse cDbCJGrid ersetzt.
+
+Ab Version 16.0 bietet DataFlex volle Unterstützung für das COM Report Control-Paket von Codejock Software zur Erstellung von Grids. Weitere Informationen finden Sie unter Verwendung von Grids. dbGrid wird verwendet, um Benutzern die Möglichkeit zu geben, eine scrollende, mehrspaltige Liste von Spaltenwerten aus einer Datenbanktabelle anzuzeigen und zu bearbeiten. Die dbGrid-Klasse unterstützt Kombinationsformulare, Kontrollkästchen, Drehformulare und Eingabeaufforderungen in einzelnen Spalten oder Zellen.
+
 Auswahllisten: Auch diese sind Obsolete und neu erstellt worden.
 
 
