@@ -7,7 +7,7 @@ Wenn aus einer falsch eigegebenen Einzahlung eine Auszahlung gemacht werden soll
 
 Infos zu den Funktionen
 
-Die einzelnen Funktionen des Grids
+#Die einzelnen Funktionen des Grids
 
 
 Willkommen zur Einführung in das neue Erfassungsprogramm Buchungen Mit diesem neuen Erfassungsprogramm werden bereits jetzt die Weichen für die 64Bit Version gestellt. dbGrid (alte Version noch aus früheren Versionen übernommen) Diese Art ist im Compiler als Obsolete markiert. Die Version 16.1 des Compilers unterstützt aus Gründen der Abwärtskompatibilität diese Art noch, kann aber auch schon die neuere cDbCJGrid Klasse verarbeiten.
