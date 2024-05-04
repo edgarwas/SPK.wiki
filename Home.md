@@ -3,4 +3,4 @@
 * **`Ideen Sammlungen usw.`**
 
 
-file:///F:\Ausgabelexi\index.html
+[Sammlung](file:///F:\Ausgabelexi\index.html)
