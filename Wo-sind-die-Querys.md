@@ -2,8 +2,11 @@
 
 Für jeden Benutzer ist ein Verzeichnis für seine Querys und für seine Ausgaben vorhanden.
 
+
+
 Die Ausgaben:
 ![grafik](https://github.com/edgarwas/EKHN/assets/167617138/04b58463-8d39-4abe-bb09-b6d1eb0a38db)
+
 In der Regel werden hier Benutzerbezogen alle Ausgaben aus den Druckprogrammen gespeichert.
 Dadurch wird sichergestellt, das kein benutzer dem anderen seine Ausgaben überschreibt.
 
