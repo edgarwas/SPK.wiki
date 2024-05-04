@@ -2,5 +2,5 @@
 * Hier findet ihr alles neue an Beschreibungen.
 * **`Ideen Sammlungen usw.`**
 
-[Sammlung](https://magentacloud.de/s/FfKj8wgEqc29zLR)
 
+file:///F:\Ausgabelexi\index.html
