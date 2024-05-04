@@ -7,3 +7,5 @@ Das heißt: Es ist besser die Zeile im Buchungsgrid zu löschen, da hier der Hil
 
 Es können alle Felder bis auf das Objekt und die Kontonummer überschrieben werden.
 Wenn aus einer falsch eigegebenen Einzahlung eine Auszahlung gemacht werden soll, so wird auch hier der Hilfssaldo angepasst
+
+### siehe Funktionen im Buchungsgrid
