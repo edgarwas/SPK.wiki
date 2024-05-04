@@ -5,3 +5,7 @@ Das erfahrt ihr aber vor der installation von mir.
 
 Bei der Installation ist darauf zu achten, das die Installation in deutsch erfolgt, da sonst die Sortierung nicht korrekt ist.
 Ferner muss nach jeder Neuinstallation die Lizenznummer aktiviert werden, da das System sonst 60 Tage als Testversion läuft und danach nicht mehr ausgeführt werden kann bis der Lizenzeintrag gemacht worden ist.
+Die Lizenz ist bei Euch auch im Programm zu sehen:
+
+
+![grafik](https://github.com/edgarwas/EKHN/assets/167617138/cd50a686-3718-4bfd-a76f-e439055bf4a5)
