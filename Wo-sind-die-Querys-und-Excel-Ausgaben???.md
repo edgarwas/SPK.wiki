@@ -20,6 +20,8 @@ Die erzeugten Excel Dateien werden auch in den ind. Verzeichnissen gespeichert.
 
    Append_Output channel 1   (psDataPath(phoWorkspace(ghoApplication))+ "\Query output\" + sNetzUser + " Output"+'\KontoKG.csv') 
 
+Die variable sNetzUser beinhaltet den Namen des Mitarbeiters im Netz. Kann von dem Benutzer im Programm abweichen.
+
 
 
 
