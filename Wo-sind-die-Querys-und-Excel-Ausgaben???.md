@@ -16,7 +16,7 @@ Hier sind die ind. Querys in Unterverzeichnissen pro Benutzer abgelegt.
 
 Die erzeugten Excel Dateien werden auch in den ind. Verzeichnissen gespeichert.
 
-// ************** so sieht der Ausgabe Befehl aus *******************************************************************************
+// ************** ### so sieht der Ausgabe Befehl aus *******************************************************************************
    Append_Output channel 1   (psDataPath(phoWorkspace(ghoApplication))+ "\Query output\" + sNetzUser + " Output"+'\KontoKG.csv') 
 // ******************************************************************************************************************************
 
