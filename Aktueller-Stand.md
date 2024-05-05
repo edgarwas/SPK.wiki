@@ -28,7 +28,6 @@ Damit sparen wir uns den Umweg über CSV Dateien.
 
 Ein gutes Beispiel für HTML  ist die neue Tages-oder Chefansicht.
 
-![grafik](https://github.com/edgarwas/EKHN/assets/167617138/50100166-3c49-4085-8058-28313d4e85d3)
 
 
 
