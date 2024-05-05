@@ -1,4 +1,4 @@
-# Willkommen im EKHN Wiki!
+# Willkommen im SPK Wiki!
 * Hier findet ihr alles neue an Beschreibungen.
 * **`Ideen Sammlungen usw.`**
 
