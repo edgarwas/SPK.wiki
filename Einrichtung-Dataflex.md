@@ -1,6 +1,7 @@
 ### Neue Installation Dataflex Client bzw. Update des Clients
 
-     Vor der Installation muss die alte Version gelöscht = deinstalliert werden. Unter Umständen ist ein Neustart erforderlich.
+     Vor der Installation muss die alte Version gelöscht = deinstalliert werden.
+     Unter Umständen ist ein Neustart erforderlich.
      Das erfahrt ihr aber vor der installation von mir.
 
 Bei der Installation ist darauf zu achten, das die Installation in deutsch erfolgt, da sonst die Sortierung nicht korrekt ist.
