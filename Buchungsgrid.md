@@ -9,3 +9,4 @@ Es können alle Felder bis auf das Objekt und die Kontonummer überschrieben wer
 Wenn aus einer falsch eigegebenen Einzahlung eine Auszahlung gemacht werden soll, so wird auch hier der Hilfssaldo angepasst
 
 ### [siehe Funktionen im Buchungsgrid](https://github.com/edgarwas/EKHN/wiki/Funktionen-im-Buchungsgrid)
+
