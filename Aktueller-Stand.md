@@ -33,7 +33,8 @@ Alle Auswertungen die in Excel enden sind in den meisten Fällen so konzipiert, 
 Bei Auswertungen die formatiert sein müssen wird in der Regel eine Vorlage aufgerufen, die alle Formatierungen bereits erhält.
 Damit sparen wir uns den Umweg über CSV Dateien.
 
-* Ein gutes Beispiel für HTML  ist die neue Tages-oder Chefansicht.
+* Ein gutes Beispiel für HTML und Java Script ist die neue Tages-oder Chefansicht.
+
 
 
 
