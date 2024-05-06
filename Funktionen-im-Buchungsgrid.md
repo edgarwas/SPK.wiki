@@ -55,4 +55,4 @@ Die Buchung kann direkt im Grid (nicht mit dem (DBDEXPLORE) gelöscht werden. Bi
 Journal kann direkt gedruckt /angesehen werden. Diese Hilfe kann angezeigt werden.
 
 
-Ende der Hilfe neues Buchungsgrid
+ [Mehr Infos](https://github.com/edgarwas/SPK/blob/main/Buchungen.pdf)
