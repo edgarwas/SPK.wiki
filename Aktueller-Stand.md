@@ -2,7 +2,7 @@ Aktueller Stand des Programms
 DataFlex 20.1
 
 
-Erwähnenswerte Besonderheiten:
+**Erwähnenswerte Besonderheiten:**
 
 * Integrierte Datensicherung und Rücksicherung (mit oder ohne Archive).
 
