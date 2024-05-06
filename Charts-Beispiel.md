@@ -1,4 +1,4 @@
-Dieser Quelcode erzeugt ein Chart. 
+Dieser Quellcode erzeugt ein Chart. 
 Die Variablen // String skg1 skg3 skg5 skg7 skg8 skg9 skg10 skg11 skg12 skg17 skg23 skgr skgr1
 werden durch ein vorher laufendes Dataflex Modul gefüllt.
 
