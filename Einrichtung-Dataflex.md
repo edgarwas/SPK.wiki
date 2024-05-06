@@ -12,4 +12,8 @@ Die Lizenz ist bei Euch auch im Programm zu sehen:
 ![grafik](https://github.com/edgarwas/EKHN/assets/167617138/cd50a686-3718-4bfd-a76f-e439055bf4a5)
 
 Die Speicherung der Daten erfolgt beim Kunden z. Zt. auf einem NAS-Filer.
-Wie die Daten angelegt werden können [siehe Betriebshandbuch](https://github.com/edgarwas/SPK/wiki/Vorlage-Betriebshandbuch) Punkt 3
+Wie die Daten angelegt werden können.
+
+ [siehe Betriebshandbuch](https://github.com/edgarwas/SPK/wiki/Vorlage-Betriebshandbuch) Punkt 3
+
+![image](https://github.com/edgarwas/SPK/assets/167617138/4341a040-16c4-46f7-845c-a41198b7ebd7)
