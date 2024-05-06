@@ -14,3 +14,6 @@ Die Procedure OnConstrain endet mit dem Befehl End_Procedure. Dieser Befehl schl
 Die Procedure OnConstrain ist eine nützliche Möglichkeit, um die Datensätze zu filtern, die von einem DDO gefunden werden können. Sie können die Procedure OnConstrain anpassen, um Ihre eigenen Bedingungen und Felder zu definieren. Sie können auch die Eigenschaft pbInheritConstraints des DDOs auf false setzen, um zu verhindern, dass die Constraints von den übergeordneten DDOs geerbt werden.
 
 Ich hoffe, dieser Blogpost hat Ihnen geholfen, die Procedure OnConstrain besser zu verstehen. Wenn Sie Fragen oder Anregungen haben, hinterlassen Sie bitte einen Kommentar.
+
+![Filter](https://github.com/edgarwas/SPK/assets/167617138/76d3c6cd-9dd5-4d5e-a495-74b18f1ec1cc)
+
