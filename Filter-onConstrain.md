@@ -16,6 +16,7 @@ Die Procedure OnConstrain ist eine nützliche Möglichkeit, um die Datensätze z
 Ich hoffe, dieser Blogpost hat Ihnen geholfen, die Procedure OnConstrain besser zu verstehen. Wenn Sie Fragen oder Anregungen haben, hinterlassen Sie bitte einen Kommentar.
 
 Dieses Beispiel sieht in Teilen so aus:
+
       If (sConstKto = "J") Begin
           Constrain KONTO.RJ eq Steuern.RJ 
           Constrain Konto.Aufl_mm eq "J"
@@ -23,5 +24,6 @@ Dieses Beispiel sieht in Teilen so aus:
       If (sConstKto = "AJ") Begin  // aktuelles Jahr
           Constrain KONTO.RJ eq Steuern.RJ 
       End
+
 ![Filter](https://github.com/edgarwas/SPK/assets/167617138/76d3c6cd-9dd5-4d5e-a495-74b18f1ec1cc)
 
