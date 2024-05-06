@@ -1,8 +1,7 @@
 Dieser Quellcode erzeugt ein Chart. 
 Die Variablen: ** **String skg1 skg3 skg5 skg7 skg8 skg9 skg10 skg11 skg12 skg17 skg23 skgr skgr1****
 
-werden durch eine vorher laufende Dataflex Procedure gefüllt.
-
+werden durch eine vorher laufende **Dataflex Procedure** gefüllt.
 
 Append sHtml '<h1>Chart prozentuale Verteilung der Konten pro KG  '
 
@@ -115,5 +114,6 @@ Append sHtml '    </script>'
 Append sHtml '     <div id="donutchart" style="HEIGHT: 500px; WIDTH: 900px">&nbsp;'
 
 Append sHtml '     </div>'
+
 
 
