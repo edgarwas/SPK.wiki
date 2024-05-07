@@ -430,7 +430,7 @@
                / Support / Hersteller </font></font></font></a>
                <o:p></o:p>
           </h2>
-          <p class="MsoNormal" style="MARGIN: 0cm 0cm 0cm 12.95pt"><span style="FONT-SIZE: 12pt; LINE-HEIGHT: 107%"><font color="#000000"><font face="Calibri"><span style="mso-spacerun: yes">&nbsp;</span>Edgar Wa&szlig;muth<span style="mso-tab-count: 1">&nbsp;&nbsp; </span></font></font></span><a href="edgar.wassmuth@gmx.de"><span style="FONT-SIZE: 12pt; LINE-HEIGHT: 107%"><u><font color="#467886" face="Calibri">edgar.wassmuth@gmx.de</font></u></span></a> 
+          <p class="MsoNormal" style="MARGIN: 0cm 0cm 0cm 12.95pt"><span style="FONT-SIZE: 12pt; LINE-HEIGHT: 107%"><font color="#000000"><font face="Calibri"><span style="mso-spacerun: yes">&nbsp;</span>Edgar Wa&szlig;muth<span style="mso-tab-count: 1">&nbsp;&nbsp; </span></font></font></span><a href=""><span style="FONT-SIZE: 12pt; LINE-HEIGHT: 107%"><u><font color="#467886" face="Calibri"></font></u></span></a> 
                <o:p></o:p>
           </p>
           <br style="PAGE-BREAK-BEFORE: always; mso-special-character: line-break" clear="all">
