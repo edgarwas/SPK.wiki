@@ -23,11 +23,8 @@ Bestimmte Nachdrucke aus dem Archiv sind möglich
 * Einbindung der Microsoft EDGE WebView2-Laufzeit Umgebung
 
 Dadurch können alle unterstützten Dateien im Programm direkt angesehen werden.
-Dadurch ist es auch möglich HTML-basierte Formulare in die Anwendung zu integrieren
-Einbindung von Auswertungen und Grafiken die HTML-Basiert sind
-
- 
-und vieles mehr
+Dadurch ist es auch möglich HTML-basierte Formulare in die Anwendung zu integrieren.
+Einbindung von Auswertungen und Grafiken die HTML-Basiert sind und vieles mehr.
 
 Alle Auswertungen die in Excel enden sind in den meisten Fällen so konzipiert, das eine Ausgabe in das ClipBoard erfolgt.
 Bei Auswertungen die formatiert sein müssen wird in der Regel eine Vorlage aufgerufen, die alle Formatierungen bereits erhält.
