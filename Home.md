@@ -3,3 +3,5 @@
 * **`Ideen Sammlungen usw.`**
 * **`wird fortlaufend ergänzt`**
 
+### [Homepage Kurzbeschreibung](https://edgarwas.github.io/SPK/)
+
