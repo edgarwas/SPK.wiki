@@ -14,6 +14,6 @@ Die Lizenz ist bei Euch auch im Programm zu sehen:
 Die Speicherung der Daten erfolgt beim Kunden z. Zt. auf einem NAS-Filer.
 Wie die Daten angelegt werden können.
 
- [siehe Betriebshandbuch](https://github.com/edgarwas/SPK/wiki/Vorlage-Betriebshandbuch) Punkt 3
+ [siehe Betriebshandbuch](https://github.com/edgarwas/SPK/wiki/Vorlage-Betriebshandbuch) **Punkt 3**
 
 ![image](https://github.com/edgarwas/SPK/assets/167617138/4341a040-16c4-46f7-845c-a41198b7ebd7)
