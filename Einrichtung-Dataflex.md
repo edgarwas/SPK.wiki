@@ -19,3 +19,6 @@ Wie die Daten angelegt werden können.
 ![image](https://github.com/edgarwas/SPK/assets/167617138/4341a040-16c4-46f7-845c-a41198b7ebd7)
 
 Ab dem 24.06.2024 läuft alles auf einem Windows 2019 Terminal-Server
+
+![grafik](https://github.com/edgarwas/SPK/assets/167617138/9a431575-1087-4155-a99f-7d3bfb46b039)
+
